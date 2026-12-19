@@ -15,7 +15,7 @@
 .vibe-popup-lock { overflow: hidden; }
 .vibe-popup__shade { position: fixed; inset: 0; z-index: 1000; background: var(--vibe-popup-shade); backdrop-filter: blur(0.25rem); }
 /* Слой с окном прокручивается как страница: окно растёт с содержимым и уходит за нижний край */
-.vibe-popup__wrap { position: fixed; inset: 0; z-index: 1001; display: flex; justify-content: center; align-items: flex-start; overflow-y: auto; overscroll-behavior: contain; padding: var(--vibe-popup-gap) 24px 0; }
+.vibe-popup__wrap { position: fixed; inset: 0; z-index: 1001; display: flex; justify-content: center; align-items: flex-start; overflow-y: auto; scrollbar-gutter: stable both-edges; overscroll-behavior: contain; padding: var(--vibe-popup-gap) 24px 0; }
 .vibe-popup__panel { position: relative; display: flex; width: min(100%, var(--vibe-popup-width)); border-radius: var(--vibe-popup-radius); background: var(--vibe-popup-bg); color: var(--vibe-popup-fg); box-shadow: var(--vibe-popup-shadow); outline: none; margin-bottom: var(--vibe-popup-gap); }
 .vibe-popup--wide .vibe-popup__panel { width: min(100%, var(--vibe-popup-wide-width)); }
 .vibe-popup__body { flex: 1; min-width: 0; padding: 56px 48px; }
